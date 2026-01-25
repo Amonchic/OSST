@@ -1,5 +1,5 @@
 #!/bin/bash
-53  cat > City <<EOF
+cat > City <<EOF
 Moscow - Moskow
 EKB - Sverd obl
 SPB - Len obl
